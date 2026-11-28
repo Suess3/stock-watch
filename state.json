@@ -1,12 +1,12 @@
 {
   "VWCE.DE": {
     "below": false,
-    "change_dir": "up",
+    "change_dir": null,
     "last_alert": "2026-11-27T05:19:44.867646+00:00"
   },
   "^GSPC": {
     "below": true,
-    "change_dir": "up",
+    "change_dir": null,
     "last_alert": "2026-11-28T13:59:55.379327+00:00"
   },
   "__backfill_tries": {},
@@ -2823,5 +2823,5 @@
       ]
     ]
   },
-  "__last_check": "2026-11-28T13:59:55+00:00"
+  "__last_check": "2026-11-28T21:39:26+00:00"
 }
